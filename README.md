@@ -24,15 +24,15 @@ Aplikasi memiliki tiga halaman utama:
 
 ### Halaman Ringkasan Matkul
 
-![Halaman Ringkasan Matkul]([assets/ringkasan](image.png))
+![Halaman Ringkasan Matkul](image.png)
 
 ### Halaman Daftar Pertemuan
 
-![Halaman Daftar Pertemuan]([assets/pertemuan](image-1.png))
+![Halaman Daftar Pertemuan](image-1.png)
 
 ### Halaman Jadwal Mingguan
 
-![Halaman Jadwal Mingguan]([assets/jadwal](image-2.png))
+![Halaman Jadwal Mingguan](image-2.png)
 
 ## Struktur Project
 
